@@ -1,0 +1,7 @@
+Below are the available command line switches and their details:
+
+Switch|Parameters|Description|Can be used with|Cannot be used with
+----|----|----|----|----
+/e<br /> /export|filetype filepath|Exports requirement check results to a file of a certain format:<br />* CSV: Comma Separated Values, will append without headers to an existing file if one exists.<br />* TXT: Plain Text File, will always overwrite existing files|/s|/h
+/h<br />/help<br />/?|-|Displays a help dialog, Then exits|None|All
+/s<br /> /silent|-|Does not display the GUI but still runs checks and returns an Exit Code. Exit Code can be obtained using: `(Start-Process WhyNotWin11.exe -PassThru -Wait).ExitCode`|/e|/h

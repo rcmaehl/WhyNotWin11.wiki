@@ -1,0 +1,21 @@
+Group Policy Key: HKLM\Software\Policies\Robert Maehl Software\WhyNotWin11
+  - Force MUI Language (DWORD, ForcedMUI)
+  - Hide Sidebar Program Name (DWORD, NoAppName)
+  - Change Displayed Name (STRING, SetAppName)
+  - Hide Startup Progress Bar (DWORD, NoProgress)
+  - Hide Info Icons (DWORD, NoInfoBox)
+  - Hide Social Icons (DWORD, NoSocials)
+  - Hide "You're In/Compatible" Results PopUp (DWORD, NoPopUp)
+  - Hide Settings Icon (DWORD, NoSettings. 2 Bytes of Flags)
+    - Hide Info Pane = 1
+    - Hide Guides Pane = 2
+    - Disable Translation Switcher = 4
+    - Hide Translation Metadata Info = 8
+    - Disable Theme Switcher = 16
+    - Hide Theme Metadata Info = 32
+    - Hide All Settings = 65535
+  - Hide Update Button (DWORD, NoUpdate)
+  - Set Theme (STRING, ThemeFile, Full File Path to Theme Template File) 
+  - Set Sidebar Image (STRING, SidebarImg, Full File Path to PNG)
+  - Set Background Image (STRING, MainImg, Full File Path to PNG)
+  - Set Footer Image (STRING, FooterImg, Full File Path to PNG) 
